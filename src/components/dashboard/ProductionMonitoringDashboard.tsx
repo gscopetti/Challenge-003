@@ -257,10 +257,10 @@ export function ProductionMonitoringDashboard({ metrics }: ProductionMonitoringD
             <strong>ROI:</strong> Revenue generated per deal attempted when focusing on top tiers
           </li>
           <li>
-            <strong>Lift > 1.2x:</strong> Model effectively separates winners from losers
+            <strong>Lift {'>='} 1.2x:</strong> Model effectively separates winners from losers
           </li>
           <li>
-            <strong>Revenue/Attempt > $0:</strong> Overall strategy is profitable
+            <strong>Revenue/Attempt {'>='} $0:</strong> Overall strategy is profitable
           </li>
         </ul>
       </Card>
