@@ -1,4 +1,3 @@
-import React, { useMemo } from 'react';
 import { Card, Badge } from '@/components/ui';
 
 interface MonitoringMetrics {
